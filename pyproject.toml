@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openvpn2socks"
+version = "0.1.0"
+description = "Connect to OpenVPN and expose HTTP/SOCKS proxies without routing the whole system"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+openvpn2socks = "openvpn2socks.main:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["openvpn2socks*"]
